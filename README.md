@@ -3,7 +3,7 @@
 A bare-metal AMD SVM hypervisor written in Rust and assembly. It loads from a
 PCIe card's option ROM as a UEFI DXE driver, takes over every core before the
 operating system starts, and then runs that operating system as its only guest
-on the real hardware.
+on the real hardware..
 
 **Status:** boots Windows 11 to the desktop on a Zen 5 desktop (Family 1Ah
 Model 44h, 24 logical CPUs) and stays up under load. This is a personal
